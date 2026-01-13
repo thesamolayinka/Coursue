@@ -1,0 +1,151 @@
+*{
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+    font-family: Inter;
+}
+body{
+    min-height: 100vh;
+    max-width: 100vw;
+    display: flex;
+    flex-direction: row;
+    background-color: white;
+}
+.L_Sidebar{
+    width: 18vw;
+    height: 200vh;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 25px;
+    justify-content: space-between;
+}
+.Upper{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.Logo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: start;
+}
+.Logo img{
+    width: 40px;
+    height: 40px;
+}
+.Logo h1{
+    color: rgb(121,65,254);
+    font-size: large;
+}
+.Overview{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.Overview h1{
+    font-size: large;
+    font-weight: 500;
+}
+.Overview nav{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.Overview nav a{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    text-decoration: none;
+}
+.Overview nav a img{
+    width: 20px;
+    height: 20px;
+}
+.Overview nav a h2{
+    font-size: small;
+    font-weight: 500;
+    color: black;
+}
+.Overview nav a:nth-child(1) h2{
+    color: rgb(121,65,254);
+}
+.Friends{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.Friends h1{
+    font-size: large;
+    font-weight: 500;
+}
+.Friends a{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+}
+.Friends a img{
+    width: 35px;
+    height: 35px;
+    border-radius: 50px;
+}
+.Friends a h2{
+    font-size: small;
+    font-weight: 600;
+    color: black;
+}
+.Friends a h3{
+    font-size: smaller;
+    font-weight: 400;
+    color: black;
+}
+.Lower{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.Lower h1{
+    font-size: large;
+    font-weight: 500;
+}
+.Lower div{
+    display: flex;
+    gap: 15px;
+    flex-direction: column;
+}
+.Lower div a{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    text-decoration: none;
+}
+.Lower div a img{
+    width: 20px;
+    height: 20px;
+}
+.Lower div a h2{
+    font-size: small;
+    font-weight: 500;
+    color: black;
+}
+.Lower div a:nth-child(2) h2{
+    color: red;
+}
+.Main{
+    width: 57vw;
+    height: 200vh;
+    background-color: ;
+}
+.R_Sidebar{
+    width: 25vw;
+    height: 200vh;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    background-color: white;
+}
