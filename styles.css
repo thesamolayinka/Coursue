@@ -141,11 +141,165 @@ body{
 .Main{
     width: 57vw;
     height: 200vh;
-    background-color: ;
 }
 .R_Sidebar{
     width: 25vw;
     height: 200vh;
     box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
     background-color: white;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.R_Sidebar .First{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+.R_Sidebar .First h1{
+    font-size: large;
+    font-weight: 500;
+}
+.R_Sidebar .Second{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+.R_Sidebar .Second img{
+    width: 90px;
+    height: 90px;
+    border-radius: 50px;
+}
+.R_Sidebar .Second .Good_Morning{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    align-items: center;
+    justify-content: center;
+}
+.R_Sidebar .Second h1{
+    font-size: x-large;
+    font-weight: 600;
+    color: black;
+}
+.R_Sidebar .Second p{
+    font-size: smaller;
+    font-weight: 400;
+    color: black;
+    text-align: center;
+}
+.R_Sidebar .Second .Buttons{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+}
+.R_Sidebar .Second .Buttons img{
+    width: 40px;
+    height: 40px;
+}
+.R_Sidebar .Graph{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.R_Sidebar .Fourth{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    align-items: center;
+    /* justify-content: flex-start; */
+}
+.R_Sidebar .Fourth .mentor{
+    display: flex;
+    width: 100%;
+    /* flex-direction: row; */
+    align-items: center;
+    justify-content: space-between;
+    /* background-color: black; */
+}
+.R_Sidebar .Fourth .mentor h1{
+    font-size: large;
+    font-weight: 500;
+}
+.R_Sidebar .Fourth .mentor_list{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    /* background-color: red; */
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+.R_Sidebar .Fourth .mentor_list div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.R_Sidebar .Fourth .mentor_list div div{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+}
+.R_Sidebar .Fourth .mentor_list div div img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50px;
+}
+.R_Sidebar .Fourth .mentor_list div div div{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    justify-content: center;
+    align-items: flex-start;
+}
+.R_Sidebar .Fourth .mentor_list div div div h2{
+    font-size: medium;
+    font-weight: 600;
+    color: black;
+}
+.R_Sidebar .Fourth .mentor_list div div div h3{
+    font-size: smaller;
+    font-weight: 400;
+    color: black;
+}
+.R_Sidebar .Fourth .mentor_list hr{
+    width: 100%;
+    /* height: 1px; */
+    /* background-color: black; */
+}
+.R_Sidebar .Fourth .mentor_list div a button{
+    border: none;
+    background-color: rgb(112,45,255);
+    border-radius: 20px;
+    width: 60px;
+    height: 30px;
+    color: white;
+    font-size: small;
+}
+.R_Sidebar .Fourth .see_all{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+}
+.R_Sidebar .Fourth .see_all a{
+    width: 100%;
+}
+.R_Sidebar .Fourth .see_all a button{
+    border: none;
+    background-color: rgb(226,213,255);
+    border-radius: 20px;
+    width: 100%;
+    height: 100%;
+    color: rgb(112,45,255);
+    font-size: medium;
 }
